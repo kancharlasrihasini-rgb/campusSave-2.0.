@@ -132,9 +132,8 @@ with tab1:
     st.caption("These totals describe the selected dataset only. With the bundled data, all numbers are synthetic.")
     by_dish = data.groupby("dish", as_index=False)[["prepared", "sold", "leftover"]].sum()
     st.bar_chart(by_dish.set_index("dish")[["prepared", "sold", "leftover"]])
-    day_summary = data.groupby(data["date"].dt.date, as_index=False)[["prepared", "sold", "leftover"]].sum()
-    day_summary = day_summary.rename(columns={"date": "Date"})
-    st.line_chart(day_summary.set_index("Date")[["prepared", "sold", "leftover"]])
+    day_summary = data.assign(Date=data["date"].dt.date).groupby("Date", as_index=False)[["prepared", "sold", "leftover"]].sum()
+    st.line_chart(day_summary.set_index("Date"))
     st.markdown("**Interpretation tip:** High leftovers may indicate over-preparation, but low leftovers do not always mean good planning—stockouts can hide unmet demand.")
 
 with tab2:
