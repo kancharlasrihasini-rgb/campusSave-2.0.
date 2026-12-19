@@ -1,0 +1,421 @@
+date,dish,meal_period,preorders,campus_event,exam_day,prepared,sold,leftover,stockout
+2026-10-01,Veg Meals,Lunch,11,0,0,40,33,7,0
+2026-10-01,Chicken Biryani,Lunch,9,0,0,30,26,4,0
+2026-10-01,Dosa,Breakfast,8,0,0,25,22,3,0
+2026-10-01,Fried Rice,Dinner,10,0,0,28,25,3,0
+2026-10-01,Sandwich,Snacks,8,0,0,20,20,0,1
+2026-10-01,Idli,Breakfast,10,0,0,22,22,0,1
+2026-10-01,Paneer Rice,Dinner,5,0,0,24,24,0,1
+2026-10-02,Veg Meals,Lunch,12,1,0,45,35,10,0
+2026-10-02,Chicken Biryani,Lunch,10,1,0,35,29,6,0
+2026-10-02,Dosa,Breakfast,9,1,0,30,26,4,0
+2026-10-02,Fried Rice,Dinner,11,1,0,33,21,12,0
+2026-10-02,Sandwich,Snacks,9,1,0,25,17,8,0
+2026-10-02,Idli,Breakfast,4,1,0,27,21,6,0
+2026-10-02,Paneer Rice,Dinner,6,1,0,29,24,5,0
+2026-10-03,Veg Meals,Lunch,13,0,0,40,37,3,0
+2026-10-03,Chicken Biryani,Lunch,11,0,0,30,23,7,0
+2026-10-03,Dosa,Breakfast,10,0,0,25,21,4,0
+2026-10-03,Fried Rice,Dinner,12,0,0,28,26,2,0
+2026-10-03,Sandwich,Snacks,3,0,0,20,14,6,0
+2026-10-03,Idli,Breakfast,5,0,0,22,19,3,0
+2026-10-03,Paneer Rice,Dinner,7,0,0,24,23,1,0
+2026-10-04,Veg Meals,Lunch,14,0,0,40,39,1,0
+2026-10-04,Chicken Biryani,Lunch,12,0,0,30,26,4,0
+2026-10-04,Dosa,Breakfast,11,0,0,25,25,0,1
+2026-10-04,Fried Rice,Dinner,6,0,0,28,22,6,0
+2026-10-04,Sandwich,Snacks,4,0,0,20,20,0,1
+2026-10-04,Idli,Breakfast,6,0,0,22,17,5,0
+2026-10-04,Paneer Rice,Dinner,8,0,0,24,22,2,0
+2026-10-05,Veg Meals,Lunch,15,0,0,40,32,8,0
+2026-10-05,Chicken Biryani,Lunch,13,0,0,30,29,1,0
+2026-10-05,Dosa,Breakfast,5,0,0,25,20,5,0
+2026-10-05,Fried Rice,Dinner,7,0,0,28,27,1,0
+2026-10-05,Sandwich,Snacks,5,0,0,20,17,3,0
+2026-10-05,Idli,Breakfast,7,0,0,22,22,0,1
+2026-10-05,Paneer Rice,Dinner,9,0,0,24,21,3,0
+2026-10-06,Veg Meals,Lunch,16,0,0,40,34,6,0
+2026-10-06,Chicken Biryani,Lunch,7,0,0,30,23,7,0
+2026-10-06,Dosa,Breakfast,6,0,0,25,24,1,0
+2026-10-06,Fried Rice,Dinner,8,0,0,28,23,5,0
+2026-10-06,Sandwich,Snacks,6,0,0,20,14,6,0
+2026-10-06,Idli,Breakfast,8,0,0,22,22,0,1
+2026-10-06,Paneer Rice,Dinner,10,0,0,24,20,4,0
+2026-10-07,Veg Meals,Lunch,10,0,0,40,36,4,0
+2026-10-07,Chicken Biryani,Lunch,8,0,0,30,26,4,0
+2026-10-07,Dosa,Breakfast,7,0,0,25,19,6,0
+2026-10-07,Fried Rice,Dinner,9,0,0,28,28,0,1
+2026-10-07,Sandwich,Snacks,7,0,0,20,20,0,1
+2026-10-07,Idli,Breakfast,9,0,0,22,20,2,0
+2026-10-07,Paneer Rice,Dinner,11,0,0,24,19,5,0
+2026-10-08,Veg Meals,Lunch,11,0,0,40,38,2,0
+2026-10-08,Chicken Biryani,Lunch,9,0,0,30,29,1,0
+2026-10-08,Dosa,Breakfast,8,0,0,25,23,2,0
+2026-10-08,Fried Rice,Dinner,10,0,0,28,24,4,0
+2026-10-08,Sandwich,Snacks,8,0,0,20,17,3,0
+2026-10-08,Idli,Breakfast,10,0,0,22,18,4,0
+2026-10-08,Paneer Rice,Dinner,5,0,0,24,18,6,0
+2026-10-09,Veg Meals,Lunch,12,1,0,45,31,14,0
+2026-10-09,Chicken Biryani,Lunch,10,1,0,35,23,12,0
+2026-10-09,Dosa,Breakfast,9,1,0,30,18,12,0
+2026-10-09,Fried Rice,Dinner,11,1,0,33,20,13,0
+2026-10-09,Sandwich,Snacks,9,1,0,25,14,11,0
+2026-10-09,Idli,Breakfast,4,1,0,27,16,11,0
+2026-10-09,Paneer Rice,Dinner,6,1,0,29,17,12,0
+2026-10-10,Veg Meals,Lunch,13,0,1,40,33,7,0
+2026-10-10,Chicken Biryani,Lunch,11,0,1,30,26,4,0
+2026-10-10,Dosa,Breakfast,10,0,1,25,22,3,0
+2026-10-10,Fried Rice,Dinner,12,0,1,28,25,3,0
+2026-10-10,Sandwich,Snacks,3,0,1,20,20,0,1
+2026-10-10,Idli,Breakfast,5,0,1,22,22,0,1
+2026-10-10,Paneer Rice,Dinner,7,0,1,24,24,0,1
+2026-10-11,Veg Meals,Lunch,14,0,1,40,35,5,0
+2026-10-11,Chicken Biryani,Lunch,12,0,1,30,29,1,0
+2026-10-11,Dosa,Breakfast,11,0,1,25,25,0,1
+2026-10-11,Fried Rice,Dinner,6,0,1,28,21,7,0
+2026-10-11,Sandwich,Snacks,4,0,1,20,17,3,0
+2026-10-11,Idli,Breakfast,6,0,1,22,21,1,0
+2026-10-11,Paneer Rice,Dinner,8,0,1,24,24,0,1
+2026-10-12,Veg Meals,Lunch,15,0,1,40,37,3,0
+2026-10-12,Chicken Biryani,Lunch,13,0,1,30,23,7,0
+2026-10-12,Dosa,Breakfast,5,0,1,25,21,4,0
+2026-10-12,Fried Rice,Dinner,7,0,1,28,26,2,0
+2026-10-12,Sandwich,Snacks,5,0,1,20,14,6,0
+2026-10-12,Idli,Breakfast,7,0,1,22,19,3,0
+2026-10-12,Paneer Rice,Dinner,9,0,1,24,23,1,0
+2026-10-13,Veg Meals,Lunch,16,0,0,40,39,1,0
+2026-10-13,Chicken Biryani,Lunch,7,0,0,30,26,4,0
+2026-10-13,Dosa,Breakfast,6,0,0,25,25,0,1
+2026-10-13,Fried Rice,Dinner,8,0,0,28,22,6,0
+2026-10-13,Sandwich,Snacks,6,0,0,20,20,0,1
+2026-10-13,Idli,Breakfast,8,0,0,22,17,5,0
+2026-10-13,Paneer Rice,Dinner,10,0,0,24,22,2,0
+2026-10-14,Veg Meals,Lunch,10,0,0,40,32,8,0
+2026-10-14,Chicken Biryani,Lunch,8,0,0,30,29,1,0
+2026-10-14,Dosa,Breakfast,7,0,0,25,20,5,0
+2026-10-14,Fried Rice,Dinner,9,0,0,28,27,1,0
+2026-10-14,Sandwich,Snacks,7,0,0,20,17,3,0
+2026-10-14,Idli,Breakfast,9,0,0,22,22,0,1
+2026-10-14,Paneer Rice,Dinner,11,0,0,24,21,3,0
+2026-10-15,Veg Meals,Lunch,11,0,0,40,34,6,0
+2026-10-15,Chicken Biryani,Lunch,9,0,0,30,23,7,0
+2026-10-15,Dosa,Breakfast,8,0,0,25,24,1,0
+2026-10-15,Fried Rice,Dinner,10,0,0,28,23,5,0
+2026-10-15,Sandwich,Snacks,8,0,0,20,14,6,0
+2026-10-15,Idli,Breakfast,10,0,0,22,22,0,1
+2026-10-15,Paneer Rice,Dinner,5,0,0,24,20,4,0
+2026-10-16,Veg Meals,Lunch,12,1,0,45,36,9,0
+2026-10-16,Chicken Biryani,Lunch,10,1,0,35,26,9,0
+2026-10-16,Dosa,Breakfast,9,1,0,30,19,11,0
+2026-10-16,Fried Rice,Dinner,11,1,0,33,28,5,0
+2026-10-16,Sandwich,Snacks,9,1,0,25,20,5,0
+2026-10-16,Idli,Breakfast,4,1,0,27,20,7,0
+2026-10-16,Paneer Rice,Dinner,6,1,0,29,19,10,0
+2026-10-17,Veg Meals,Lunch,13,0,0,40,38,2,0
+2026-10-17,Chicken Biryani,Lunch,11,0,0,30,29,1,0
+2026-10-17,Dosa,Breakfast,10,0,0,25,23,2,0
+2026-10-17,Fried Rice,Dinner,12,0,0,28,24,4,0
+2026-10-17,Sandwich,Snacks,3,0,0,20,17,3,0
+2026-10-17,Idli,Breakfast,5,0,0,22,18,4,0
+2026-10-17,Paneer Rice,Dinner,7,0,0,24,18,6,0
+2026-10-18,Veg Meals,Lunch,14,0,0,40,31,9,0
+2026-10-18,Chicken Biryani,Lunch,12,0,0,30,23,7,0
+2026-10-18,Dosa,Breakfast,11,0,0,25,18,7,0
+2026-10-18,Fried Rice,Dinner,6,0,0,28,20,8,0
+2026-10-18,Sandwich,Snacks,4,0,0,20,14,6,0
+2026-10-18,Idli,Breakfast,6,0,0,22,16,6,0
+2026-10-18,Paneer Rice,Dinner,8,0,0,24,17,7,0
+2026-10-19,Veg Meals,Lunch,15,0,0,40,33,7,0
+2026-10-19,Chicken Biryani,Lunch,13,0,0,30,26,4,0
+2026-10-19,Dosa,Breakfast,5,0,0,25,22,3,0
+2026-10-19,Fried Rice,Dinner,7,0,0,28,25,3,0
+2026-10-19,Sandwich,Snacks,5,0,0,20,20,0,1
+2026-10-19,Idli,Breakfast,7,0,0,22,22,0,1
+2026-10-19,Paneer Rice,Dinner,9,0,0,24,24,0,1
+2026-10-20,Veg Meals,Lunch,16,0,0,40,35,5,0
+2026-10-20,Chicken Biryani,Lunch,7,0,0,30,29,1,0
+2026-10-20,Dosa,Breakfast,6,0,0,25,25,0,1
+2026-10-20,Fried Rice,Dinner,8,0,0,28,21,7,0
+2026-10-20,Sandwich,Snacks,6,0,0,20,17,3,0
+2026-10-20,Idli,Breakfast,8,0,0,22,21,1,0
+2026-10-20,Paneer Rice,Dinner,10,0,0,24,24,0,1
+2026-10-21,Veg Meals,Lunch,10,0,0,40,37,3,0
+2026-10-21,Chicken Biryani,Lunch,8,0,0,30,23,7,0
+2026-10-21,Dosa,Breakfast,7,0,0,25,21,4,0
+2026-10-21,Fried Rice,Dinner,9,0,0,28,26,2,0
+2026-10-21,Sandwich,Snacks,7,0,0,20,14,6,0
+2026-10-21,Idli,Breakfast,9,0,0,22,19,3,0
+2026-10-21,Paneer Rice,Dinner,11,0,0,24,23,1,0
+2026-10-22,Veg Meals,Lunch,11,0,0,40,39,1,0
+2026-10-22,Chicken Biryani,Lunch,9,0,0,30,26,4,0
+2026-10-22,Dosa,Breakfast,8,0,0,25,25,0,1
+2026-10-22,Fried Rice,Dinner,10,0,0,28,22,6,0
+2026-10-22,Sandwich,Snacks,8,0,0,20,20,0,1
+2026-10-22,Idli,Breakfast,10,0,0,22,17,5,0
+2026-10-22,Paneer Rice,Dinner,5,0,0,24,22,2,0
+2026-10-23,Veg Meals,Lunch,12,1,0,45,32,13,0
+2026-10-23,Chicken Biryani,Lunch,10,1,0,35,29,6,0
+2026-10-23,Dosa,Breakfast,9,1,0,30,20,10,0
+2026-10-23,Fried Rice,Dinner,11,1,0,33,27,6,0
+2026-10-23,Sandwich,Snacks,9,1,0,25,17,8,0
+2026-10-23,Idli,Breakfast,4,1,0,27,24,3,0
+2026-10-23,Paneer Rice,Dinner,6,1,0,29,21,8,0
+2026-10-24,Veg Meals,Lunch,13,0,0,40,34,6,0
+2026-10-24,Chicken Biryani,Lunch,11,0,0,30,23,7,0
+2026-10-24,Dosa,Breakfast,10,0,0,25,24,1,0
+2026-10-24,Fried Rice,Dinner,12,0,0,28,23,5,0
+2026-10-24,Sandwich,Snacks,3,0,0,20,14,6,0
+2026-10-24,Idli,Breakfast,5,0,0,22,22,0,1
+2026-10-24,Paneer Rice,Dinner,7,0,0,24,20,4,0
+2026-10-25,Veg Meals,Lunch,14,0,0,40,36,4,0
+2026-10-25,Chicken Biryani,Lunch,12,0,0,30,26,4,0
+2026-10-25,Dosa,Breakfast,11,0,0,25,19,6,0
+2026-10-25,Fried Rice,Dinner,6,0,0,28,28,0,1
+2026-10-25,Sandwich,Snacks,4,0,0,20,20,0,1
+2026-10-25,Idli,Breakfast,6,0,0,22,20,2,0
+2026-10-25,Paneer Rice,Dinner,8,0,0,24,19,5,0
+2026-10-26,Veg Meals,Lunch,15,0,0,40,38,2,0
+2026-10-26,Chicken Biryani,Lunch,13,0,0,30,29,1,0
+2026-10-26,Dosa,Breakfast,5,0,0,25,23,2,0
+2026-10-26,Fried Rice,Dinner,7,0,0,28,24,4,0
+2026-10-26,Sandwich,Snacks,5,0,0,20,17,3,0
+2026-10-26,Idli,Breakfast,7,0,0,22,18,4,0
+2026-10-26,Paneer Rice,Dinner,9,0,0,24,18,6,0
+2026-10-27,Veg Meals,Lunch,16,0,0,40,31,9,0
+2026-10-27,Chicken Biryani,Lunch,7,0,0,30,23,7,0
+2026-10-27,Dosa,Breakfast,6,0,0,25,18,7,0
+2026-10-27,Fried Rice,Dinner,8,0,0,28,20,8,0
+2026-10-27,Sandwich,Snacks,6,0,0,20,14,6,0
+2026-10-27,Idli,Breakfast,8,0,0,22,16,6,0
+2026-10-27,Paneer Rice,Dinner,10,0,0,24,17,7,0
+2026-10-28,Veg Meals,Lunch,10,0,0,40,33,7,0
+2026-10-28,Chicken Biryani,Lunch,8,0,0,30,26,4,0
+2026-10-28,Dosa,Breakfast,7,0,0,25,22,3,0
+2026-10-28,Fried Rice,Dinner,9,0,0,28,25,3,0
+2026-10-28,Sandwich,Snacks,7,0,0,20,20,0,1
+2026-10-28,Idli,Breakfast,9,0,0,22,22,0,1
+2026-10-28,Paneer Rice,Dinner,11,0,0,24,24,0,1
+2026-10-29,Veg Meals,Lunch,11,0,0,40,35,5,0
+2026-10-29,Chicken Biryani,Lunch,9,0,0,30,29,1,0
+2026-10-29,Dosa,Breakfast,8,0,0,25,25,0,1
+2026-10-29,Fried Rice,Dinner,10,0,0,28,21,7,0
+2026-10-29,Sandwich,Snacks,8,0,0,20,17,3,0
+2026-10-29,Idli,Breakfast,10,0,0,22,21,1,0
+2026-10-29,Paneer Rice,Dinner,5,0,0,24,24,0,1
+2026-10-30,Veg Meals,Lunch,12,1,0,45,37,8,0
+2026-10-30,Chicken Biryani,Lunch,10,1,0,35,23,12,0
+2026-10-30,Dosa,Breakfast,9,1,0,30,21,9,0
+2026-10-30,Fried Rice,Dinner,11,1,0,33,26,7,0
+2026-10-30,Sandwich,Snacks,9,1,0,25,14,11,0
+2026-10-30,Idli,Breakfast,4,1,0,27,19,8,0
+2026-10-30,Paneer Rice,Dinner,6,1,0,29,23,6,0
+2026-10-31,Veg Meals,Lunch,13,0,0,40,39,1,0
+2026-10-31,Chicken Biryani,Lunch,11,0,0,30,26,4,0
+2026-10-31,Dosa,Breakfast,10,0,0,25,25,0,1
+2026-10-31,Fried Rice,Dinner,12,0,0,28,22,6,0
+2026-10-31,Sandwich,Snacks,3,0,0,20,20,0,1
+2026-10-31,Idli,Breakfast,5,0,0,22,17,5,0
+2026-10-31,Paneer Rice,Dinner,7,0,0,24,22,2,0
+2026-11-01,Veg Meals,Lunch,14,0,0,40,32,8,0
+2026-11-01,Chicken Biryani,Lunch,12,0,0,30,29,1,0
+2026-11-01,Dosa,Breakfast,11,0,0,25,20,5,0
+2026-11-01,Fried Rice,Dinner,6,0,0,28,27,1,0
+2026-11-01,Sandwich,Snacks,4,0,0,20,17,3,0
+2026-11-01,Idli,Breakfast,6,0,0,22,22,0,1
+2026-11-01,Paneer Rice,Dinner,8,0,0,24,21,3,0
+2026-11-02,Veg Meals,Lunch,15,0,0,40,34,6,0
+2026-11-02,Chicken Biryani,Lunch,13,0,0,30,23,7,0
+2026-11-02,Dosa,Breakfast,5,0,0,25,24,1,0
+2026-11-02,Fried Rice,Dinner,7,0,0,28,23,5,0
+2026-11-02,Sandwich,Snacks,5,0,0,20,14,6,0
+2026-11-02,Idli,Breakfast,7,0,0,22,22,0,1
+2026-11-02,Paneer Rice,Dinner,9,0,0,24,20,4,0
+2026-11-03,Veg Meals,Lunch,16,0,0,40,36,4,0
+2026-11-03,Chicken Biryani,Lunch,7,0,0,30,26,4,0
+2026-11-03,Dosa,Breakfast,6,0,0,25,19,6,0
+2026-11-03,Fried Rice,Dinner,8,0,0,28,28,0,1
+2026-11-03,Sandwich,Snacks,6,0,0,20,20,0,1
+2026-11-03,Idli,Breakfast,8,0,0,22,20,2,0
+2026-11-03,Paneer Rice,Dinner,10,0,0,24,19,5,0
+2026-11-04,Veg Meals,Lunch,10,0,0,40,38,2,0
+2026-11-04,Chicken Biryani,Lunch,8,0,0,30,29,1,0
+2026-11-04,Dosa,Breakfast,7,0,0,25,23,2,0
+2026-11-04,Fried Rice,Dinner,9,0,0,28,24,4,0
+2026-11-04,Sandwich,Snacks,7,0,0,20,17,3,0
+2026-11-04,Idli,Breakfast,9,0,0,22,18,4,0
+2026-11-04,Paneer Rice,Dinner,11,0,0,24,18,6,0
+2026-11-05,Veg Meals,Lunch,11,0,0,40,31,9,0
+2026-11-05,Chicken Biryani,Lunch,9,0,0,30,23,7,0
+2026-11-05,Dosa,Breakfast,8,0,0,25,18,7,0
+2026-11-05,Fried Rice,Dinner,10,0,0,28,20,8,0
+2026-11-05,Sandwich,Snacks,8,0,0,20,14,6,0
+2026-11-05,Idli,Breakfast,10,0,0,22,16,6,0
+2026-11-05,Paneer Rice,Dinner,5,0,0,24,17,7,0
+2026-11-06,Veg Meals,Lunch,12,1,0,45,33,12,0
+2026-11-06,Chicken Biryani,Lunch,10,1,0,35,26,9,0
+2026-11-06,Dosa,Breakfast,9,1,0,30,22,8,0
+2026-11-06,Fried Rice,Dinner,11,1,0,33,25,8,0
+2026-11-06,Sandwich,Snacks,9,1,0,25,20,5,0
+2026-11-06,Idli,Breakfast,4,1,0,27,23,4,0
+2026-11-06,Paneer Rice,Dinner,6,1,0,29,25,4,0
+2026-11-07,Veg Meals,Lunch,13,0,0,40,35,5,0
+2026-11-07,Chicken Biryani,Lunch,11,0,0,30,29,1,0
+2026-11-07,Dosa,Breakfast,10,0,0,25,25,0,1
+2026-11-07,Fried Rice,Dinner,12,0,0,28,21,7,0
+2026-11-07,Sandwich,Snacks,3,0,0,20,17,3,0
+2026-11-07,Idli,Breakfast,5,0,0,22,21,1,0
+2026-11-07,Paneer Rice,Dinner,7,0,0,24,24,0,1
+2026-11-08,Veg Meals,Lunch,14,0,0,40,37,3,0
+2026-11-08,Chicken Biryani,Lunch,12,0,0,30,23,7,0
+2026-11-08,Dosa,Breakfast,11,0,0,25,21,4,0
+2026-11-08,Fried Rice,Dinner,6,0,0,28,26,2,0
+2026-11-08,Sandwich,Snacks,4,0,0,20,14,6,0
+2026-11-08,Idli,Breakfast,6,0,0,22,19,3,0
+2026-11-08,Paneer Rice,Dinner,8,0,0,24,23,1,0
+2026-11-09,Veg Meals,Lunch,15,0,0,40,39,1,0
+2026-11-09,Chicken Biryani,Lunch,13,0,0,30,26,4,0
+2026-11-09,Dosa,Breakfast,5,0,0,25,25,0,1
+2026-11-09,Fried Rice,Dinner,7,0,0,28,22,6,0
+2026-11-09,Sandwich,Snacks,5,0,0,20,20,0,1
+2026-11-09,Idli,Breakfast,7,0,0,22,17,5,0
+2026-11-09,Paneer Rice,Dinner,9,0,0,24,22,2,0
+2026-11-10,Veg Meals,Lunch,16,0,1,40,32,8,0
+2026-11-10,Chicken Biryani,Lunch,7,0,1,30,29,1,0
+2026-11-10,Dosa,Breakfast,6,0,1,25,20,5,0
+2026-11-10,Fried Rice,Dinner,8,0,1,28,27,1,0
+2026-11-10,Sandwich,Snacks,6,0,1,20,17,3,0
+2026-11-10,Idli,Breakfast,8,0,1,22,22,0,1
+2026-11-10,Paneer Rice,Dinner,10,0,1,24,21,3,0
+2026-11-11,Veg Meals,Lunch,10,0,1,40,34,6,0
+2026-11-11,Chicken Biryani,Lunch,8,0,1,30,23,7,0
+2026-11-11,Dosa,Breakfast,7,0,1,25,24,1,0
+2026-11-11,Fried Rice,Dinner,9,0,1,28,23,5,0
+2026-11-11,Sandwich,Snacks,7,0,1,20,14,6,0
+2026-11-11,Idli,Breakfast,9,0,1,22,22,0,1
+2026-11-11,Paneer Rice,Dinner,11,0,1,24,20,4,0
+2026-11-12,Veg Meals,Lunch,11,0,1,40,36,4,0
+2026-11-12,Chicken Biryani,Lunch,9,0,1,30,26,4,0
+2026-11-12,Dosa,Breakfast,8,0,1,25,19,6,0
+2026-11-12,Fried Rice,Dinner,10,0,1,28,28,0,1
+2026-11-12,Sandwich,Snacks,8,0,1,20,20,0,1
+2026-11-12,Idli,Breakfast,10,0,1,22,20,2,0
+2026-11-12,Paneer Rice,Dinner,5,0,1,24,19,5,0
+2026-11-13,Veg Meals,Lunch,12,1,0,45,38,7,0
+2026-11-13,Chicken Biryani,Lunch,10,1,0,35,29,6,0
+2026-11-13,Dosa,Breakfast,9,1,0,30,23,7,0
+2026-11-13,Fried Rice,Dinner,11,1,0,33,24,9,0
+2026-11-13,Sandwich,Snacks,9,1,0,25,17,8,0
+2026-11-13,Idli,Breakfast,4,1,0,27,18,9,0
+2026-11-13,Paneer Rice,Dinner,6,1,0,29,18,11,0
+2026-11-14,Veg Meals,Lunch,13,0,0,40,31,9,0
+2026-11-14,Chicken Biryani,Lunch,11,0,0,30,23,7,0
+2026-11-14,Dosa,Breakfast,10,0,0,25,18,7,0
+2026-11-14,Fried Rice,Dinner,12,0,0,28,20,8,0
+2026-11-14,Sandwich,Snacks,3,0,0,20,14,6,0
+2026-11-14,Idli,Breakfast,5,0,0,22,16,6,0
+2026-11-14,Paneer Rice,Dinner,7,0,0,24,17,7,0
+2026-11-15,Veg Meals,Lunch,14,0,0,40,33,7,0
+2026-11-15,Chicken Biryani,Lunch,12,0,0,30,26,4,0
+2026-11-15,Dosa,Breakfast,11,0,0,25,22,3,0
+2026-11-15,Fried Rice,Dinner,6,0,0,28,25,3,0
+2026-11-15,Sandwich,Snacks,4,0,0,20,20,0,1
+2026-11-15,Idli,Breakfast,6,0,0,22,22,0,1
+2026-11-15,Paneer Rice,Dinner,8,0,0,24,24,0,1
+2026-11-16,Veg Meals,Lunch,15,0,0,40,35,5,0
+2026-11-16,Chicken Biryani,Lunch,13,0,0,30,29,1,0
+2026-11-16,Dosa,Breakfast,5,0,0,25,25,0,1
+2026-11-16,Fried Rice,Dinner,7,0,0,28,21,7,0
+2026-11-16,Sandwich,Snacks,5,0,0,20,17,3,0
+2026-11-16,Idli,Breakfast,7,0,0,22,21,1,0
+2026-11-16,Paneer Rice,Dinner,9,0,0,24,24,0,1
+2026-11-17,Veg Meals,Lunch,16,0,0,40,37,3,0
+2026-11-17,Chicken Biryani,Lunch,7,0,0,30,23,7,0
+2026-11-17,Dosa,Breakfast,6,0,0,25,21,4,0
+2026-11-17,Fried Rice,Dinner,8,0,0,28,26,2,0
+2026-11-17,Sandwich,Snacks,6,0,0,20,14,6,0
+2026-11-17,Idli,Breakfast,8,0,0,22,19,3,0
+2026-11-17,Paneer Rice,Dinner,10,0,0,24,23,1,0
+2026-11-18,Veg Meals,Lunch,10,0,0,40,39,1,0
+2026-11-18,Chicken Biryani,Lunch,8,0,0,30,26,4,0
+2026-11-18,Dosa,Breakfast,7,0,0,25,25,0,1
+2026-11-18,Fried Rice,Dinner,9,0,0,28,22,6,0
+2026-11-18,Sandwich,Snacks,7,0,0,20,20,0,1
+2026-11-18,Idli,Breakfast,9,0,0,22,17,5,0
+2026-11-18,Paneer Rice,Dinner,11,0,0,24,22,2,0
+2026-11-19,Veg Meals,Lunch,11,0,0,40,32,8,0
+2026-11-19,Chicken Biryani,Lunch,9,0,0,30,29,1,0
+2026-11-19,Dosa,Breakfast,8,0,0,25,20,5,0
+2026-11-19,Fried Rice,Dinner,10,0,0,28,27,1,0
+2026-11-19,Sandwich,Snacks,8,0,0,20,17,3,0
+2026-11-19,Idli,Breakfast,10,0,0,22,22,0,1
+2026-11-19,Paneer Rice,Dinner,5,0,0,24,21,3,0
+2026-11-20,Veg Meals,Lunch,12,1,0,45,34,11,0
+2026-11-20,Chicken Biryani,Lunch,10,1,0,35,23,12,0
+2026-11-20,Dosa,Breakfast,9,1,0,30,24,6,0
+2026-11-20,Fried Rice,Dinner,11,1,0,33,23,10,0
+2026-11-20,Sandwich,Snacks,9,1,0,25,14,11,0
+2026-11-20,Idli,Breakfast,4,1,0,27,22,5,0
+2026-11-20,Paneer Rice,Dinner,6,1,0,29,20,9,0
+2026-11-21,Veg Meals,Lunch,13,0,0,40,36,4,0
+2026-11-21,Chicken Biryani,Lunch,11,0,0,30,26,4,0
+2026-11-21,Dosa,Breakfast,10,0,0,25,19,6,0
+2026-11-21,Fried Rice,Dinner,12,0,0,28,28,0,1
+2026-11-21,Sandwich,Snacks,3,0,0,20,20,0,1
+2026-11-21,Idli,Breakfast,5,0,0,22,20,2,0
+2026-11-21,Paneer Rice,Dinner,7,0,0,24,19,5,0
+2026-11-22,Veg Meals,Lunch,14,0,0,40,38,2,0
+2026-11-22,Chicken Biryani,Lunch,12,0,0,30,29,1,0
+2026-11-22,Dosa,Breakfast,11,0,0,25,23,2,0
+2026-11-22,Fried Rice,Dinner,6,0,0,28,24,4,0
+2026-11-22,Sandwich,Snacks,4,0,0,20,17,3,0
+2026-11-22,Idli,Breakfast,6,0,0,22,18,4,0
+2026-11-22,Paneer Rice,Dinner,8,0,0,24,18,6,0
+2026-11-23,Veg Meals,Lunch,15,0,0,40,31,9,0
+2026-11-23,Chicken Biryani,Lunch,13,0,0,30,23,7,0
+2026-11-23,Dosa,Breakfast,5,0,0,25,18,7,0
+2026-11-23,Fried Rice,Dinner,7,0,0,28,20,8,0
+2026-11-23,Sandwich,Snacks,5,0,0,20,14,6,0
+2026-11-23,Idli,Breakfast,7,0,0,22,16,6,0
+2026-11-23,Paneer Rice,Dinner,9,0,0,24,17,7,0
+2026-11-24,Veg Meals,Lunch,16,0,0,40,33,7,0
+2026-11-24,Chicken Biryani,Lunch,7,0,0,30,26,4,0
+2026-11-24,Dosa,Breakfast,6,0,0,25,22,3,0
+2026-11-24,Fried Rice,Dinner,8,0,0,28,25,3,0
+2026-11-24,Sandwich,Snacks,6,0,0,20,20,0,1
+2026-11-24,Idli,Breakfast,8,0,0,22,22,0,1
+2026-11-24,Paneer Rice,Dinner,10,0,0,24,24,0,1
+2026-11-25,Veg Meals,Lunch,10,0,0,40,35,5,0
+2026-11-25,Chicken Biryani,Lunch,8,0,0,30,29,1,0
+2026-11-25,Dosa,Breakfast,7,0,0,25,25,0,1
+2026-11-25,Fried Rice,Dinner,9,0,0,28,21,7,0
+2026-11-25,Sandwich,Snacks,7,0,0,20,17,3,0
+2026-11-25,Idli,Breakfast,9,0,0,22,21,1,0
+2026-11-25,Paneer Rice,Dinner,11,0,0,24,24,0,1
+2026-11-26,Veg Meals,Lunch,11,0,0,40,37,3,0
+2026-11-26,Chicken Biryani,Lunch,9,0,0,30,23,7,0
+2026-11-26,Dosa,Breakfast,8,0,0,25,21,4,0
+2026-11-26,Fried Rice,Dinner,10,0,0,28,26,2,0
+2026-11-26,Sandwich,Snacks,8,0,0,20,14,6,0
+2026-11-26,Idli,Breakfast,10,0,0,22,19,3,0
+2026-11-26,Paneer Rice,Dinner,5,0,0,24,23,1,0
+2026-11-27,Veg Meals,Lunch,12,1,0,45,39,6,0
+2026-11-27,Chicken Biryani,Lunch,10,1,0,35,26,9,0
+2026-11-27,Dosa,Breakfast,9,1,0,30,25,5,0
+2026-11-27,Fried Rice,Dinner,11,1,0,33,22,11,0
+2026-11-27,Sandwich,Snacks,9,1,0,25,20,5,0
+2026-11-27,Idli,Breakfast,4,1,0,27,17,10,0
+2026-11-27,Paneer Rice,Dinner,6,1,0,29,22,7,0
+2026-11-28,Veg Meals,Lunch,13,0,0,40,32,8,0
+2026-11-28,Chicken Biryani,Lunch,11,0,0,30,29,1,0
+2026-11-28,Dosa,Breakfast,10,0,0,25,20,5,0
+2026-11-28,Fried Rice,Dinner,12,0,0,28,27,1,0
+2026-11-28,Sandwich,Snacks,3,0,0,20,17,3,0
+2026-11-28,Idli,Breakfast,5,0,0,22,22,0,1
+2026-11-28,Paneer Rice,Dinner,7,0,0,24,21,3,0
+2026-11-29,Veg Meals,Lunch,14,0,0,40,34,6,0
+2026-11-29,Chicken Biryani,Lunch,12,0,0,30,23,7,0
+2026-11-29,Dosa,Breakfast,11,0,0,25,24,1,0
+2026-11-29,Fried Rice,Dinner,6,0,0,28,23,5,0
+2026-11-29,Sandwich,Snacks,4,0,0,20,14,6,0
+2026-11-29,Idli,Breakfast,6,0,0,22,22,0,1
+2026-11-29,Paneer Rice,Dinner,8,0,0,24,20,4,0
