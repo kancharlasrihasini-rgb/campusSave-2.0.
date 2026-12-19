@@ -1,6 +1,6 @@
 # CampusSave 2.0 — Prototype
 
-A Streamlit demonstration of a campus food-demand planning and human-reviewed surplus workflow.
+CampusSave 2.0 - Smart campus meal planning and food wate reduction
 
 ## 1. Requirements
 - Python 3.10 or newer (Python 3.11 recommended)
